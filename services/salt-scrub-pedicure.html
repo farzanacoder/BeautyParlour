@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salt Scrub Pedicure - Beauty Group</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../Css/style.css">
+    <link rel="stylesheet" href="../Css/responsive.css">
+    <!-- Translation Script -->
+    <script src="../JS/translations.js"></script>
+    <style>
+        .service-hero {
+            background: linear-gradient(135deg, #ff5e7e 0%, #ff9a8b 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        .service-hero h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .service-hero p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+        }
+        .service-content {
+            padding: 60px 0;
+        }
+        .service-section {
+            margin-bottom: 50px;
+        }
+        .service-section h2 {
+            color: #ff5e7e;
+            font-weight: bold;
+            margin-bottom: 30px;
+            font-size: 2rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        .service-section h2:after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: #ff5e7e;
+        }
+        .benefit-item {
+            display: flex;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            border-left: 4px solid #ff5e7e;
+        }
+        .benefit-item i {
+            color: #ff5e7e;
+            font-size: 1.5rem;
+            margin-right: 20px;
+            min-width: 30px;
+        }
+        .benefit-item p {
+            margin: 0;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 30px;
+            color: #ff5e7e;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .back-btn:hover {
+            color: #ff9a8b;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Sticky Navbar -->
+    <nav class="sticky-navbar">
+        <div class="sticky-nav-content">
+            <a class="sticky-navbar-brand" href="/">
+                <span class="sticky-logo-placeholder">
+                    <img src="/Photos/Logo.webp" alt="Beauty Group Logo" width="100">
+                </span>
+            </a>
+            <ul class="sticky-navbar-nav">
+                <li class="sticky-nav-item"><a class="sticky-nav-link" href="/">Home</a></li>
+                <li class="sticky-nav-item"><a class="sticky-nav-link" href="/">Collection</a></li>
+                <li class="sticky-nav-item"><a class="sticky-nav-link" href="/">Services</a></li>
+            </ul>
+            <div class="sticky-navbar-icons">
+                <div class="language-toggle">
+                    <button class="lang-btn active" id="langBtnEng" onclick="window.languageManager.setLanguage('en')">ENG</button>
+                    <button class="lang-btn" id="langBtnBng" onclick="window.languageManager.setLanguage('bn')">BNG</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Service Hero Section -->
+    <div class="service-hero">
+        <div class="container">
+            <h1 data-i18n="salt-scrub-pedicure-title">Salt Scrub Pedicure</h1>
+            <p data-i18n="salt-scrub-pedicure-desc">Rejuvenating foot treatment with salt scrub</p>
+        </div>
+    </div>
+
+    <!-- Service Content -->
+    <div class="service-content">
+        <div class="container">
+            <a href="../index.html" class="back-btn" data-i18n="back-to-packages">
+                <i class="fas fa-arrow-left"></i> Back to Packages
+            </a>
+
+            <!-- Description Section -->
+            <div class="service-section">
+                <h2>What is Salt Scrub Pedicure?</h2>
+                <p>Our Salt Scrub Pedicure combines the rejuvenating power of sea salt exfoliation with a complete professional foot treatment. This luxurious service removes dead skin and calluses, improves circulation, and leaves your feet silky smooth, healthy, and beautiful.</p>
+            </div>
+
+            <!-- Benefits Section -->
+            <div class="service-section">
+                <h2>Key Benefits</h2>
+                <div class="benefit-item">
+                    <i class="fas fa-sparkles"></i>
+                    <p><strong>Superior Exfoliation:</strong> Natural sea salt effectively removes calluses and dead skin</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-droplet"></i>
+                    <p><strong>Silky Smooth Feet:</strong> Reveals soft, touchable skin</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-feather"></i>
+                    <p><strong>Improved Circulation:</strong> Stimulates blood flow for healthier feet</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-shield"></i>
+                    <p><strong>Mineral Rich:</strong> Sea salt provides essential nutrients</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-heart"></i>
+                    <p><strong>Long-Lasting Results:</strong> Feet stay smooth for weeks</p>
+                </div>
+            </div>
+
+            <!-- Treatment Details -->
+            <div class="service-section">
+                <h2>Treatment Details</h2>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item"><strong>Duration:</strong> 70-80 minutes</li>
+                    <li class="list-group-item"><strong>Frequency:</strong> Every 4 weeks</li>
+                    <li class="list-group-item"><strong>Suitable for:</strong> Everyone with dry or calloused feet</li>
+                    <li class="list-group-item"><strong>Results:</strong> Immediately softer feet, lasting smoothness</li>
+                </ul>
+            </div>
+
+            <!-- Treatment Process -->
+            <div class="service-section">
+                <h2>What's Included</h2>
+                <div class="benefit-item">
+                    <i class="fas fa-check"></i>
+                    <p>Warm water soak with aromatic oils</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check"></i>
+                    <p>Sea salt scrub exfoliation</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check"></i>
+                    <p>Professional callus removal</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check"></i>
+                    <p>Cuticle care and nail shaping</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check"></i>
+                    <p>Intensive moisturizing treatment</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check"></i>
+                    <p>Luxurious foot and leg massage</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check"></i>
+                    <p>Premium nail polish application</p>
+                </div>
+            </div>
+
+            <!-- Recommendations -->
+            <div class="service-section">
+                <h2>Ideal For</h2>
+                <p>Perfect for anyone who stands all day, works outdoors, or deals with dry, cracked heels. The natural sea salt provides superior exfoliation while the intensive moisturizing components ensure your feet remain soft and healthy long after your appointment.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-section" style="margin-top: 80px;">
+        <div class="wave-container">
+            <svg class="wave" viewBox="0 0 1200 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:#ff5e7e;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                <path class="wave-path" d="M0,35 Q75,5 150,35 T300,35 T450,35 T600,35 T750,35 T900,35 T1050,35 T1200,35 L1200,110 L0,110 Z" fill="url(#waveGradient)"></path>
+                <path class="wave-path wave-path-2" d="M0,50 Q75,15 150,50 T300,50 T450,50 T600,50 T750,50 T900,50 T1050,50 T1200,50 L1200,110 L0,110 Z" fill="#ff5e7e" opacity="0.6"></path>
+                <path class="wave-path wave-path-2" d="M0,65 Q75,30 150,65 T300,65 T450,65 T600,65 T750,65 T900,65 T1050,65 T1200,65 L1200,110 L0,110 Z" fill="#ff5e7e" opacity="0.3"></path>
+            </svg>
+        </div>
+        <div class="footer-container">
+            <div class="footer-social-icons">
+                <a href="#" class="social-icon facebook-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon pinterest-icon"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#" class="social-icon instagram-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <nav class="footer-nav">
+                <a href="#" class="footer-link">Search</a>
+                <a href="#" class="footer-link">Help</a>
+                <a href="#" class="footer-link">Information</a>
+                <a href="#" class="footer-link">Privacy Policy</a>
+                <a href="#" class="footer-link">Shipping Details</a>
+            </nav>
+            <div class="footer-copyright">
+                <p>&copy; 2025 Beauty Group - All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+     <button id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+     <script src="../JS/script.js"></script>
+ </body>
+ </html>

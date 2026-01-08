@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spa Services</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <link rel="stylesheet" href="/Css/responsive.css">
+
+  <link rel="stylesheet" href="css/about.css" />
+  <!-- Translation Script -->
+  <script src="../JS/translations.js"></script>
+</head>
+
+<body>
+  <!-- ================= TOP HEADER ================= -->
+  <section class="top-header py-">
+    <div class=" text-center head-banner mt-  py-5">
+  
+      <h2 class="page-title" data-i18n="about-page-title">About</h2>
+  
+      <p class="breadcrumb-text">
+      <h6><a class="about-home" href="/index.html" data-i18n="home">Home</a></>
+        <span>/</span>
+        <a class="text-decoration-none head-text" data-i18n="about-page-title">About</a>
+        </p>
+  
+    </div>
+  </section>
+  <section class="service-section container">
+    <!-- Service 1 -->
+    <div class="row service-card align-items-center mb-5">
+      
+      <!-- <div>
+        <h5><a href="/index.html">Home</a> /<span class="head-text "> About</span></h5>
+      </div> -->
+      <div class="col-md-6 service-img-wrapper serviceImage left">
+        <img src="/Photos/about2.webp" alt="Stone Massage Treatment" />
+      </div>
+      <div class="col-md-6 service-content">
+        <div class="service-icon"></div>
+
+        <h4 class="service-title">
+          <i class="fa-solid fa-list-check service-title-icon"></i> <br />
+          <span data-i18n="about-service-1-title">Stone Massage Treatment</span>
+        </h4>
+        <p class="service-description" data-i18n="about-service-1-desc">
+          Experience the healing power of hot stone massage therapy. Our therapists use smooth, heated stones to release tension and improve circulation. This ancient therapeutic technique promotes deep relaxation and rejuvenation for your entire body.
+        </p>
+      </div>
+    </div>
+
+    <!-- Service 2 -->
+    <div class="row service-card align-items-center mb-5">
+      <div class="col-md-6 service-img-wrapper serviceImage right order-md-2">
+        <img src="/Photos/about1.webp" alt="Elegant Spa Room" />
+      </div>
+      <div class="col-md-6 service-content order-md-1">
+        <div class="service-icon"></div>
+        <h4 class="service-title">
+          <i class="fa-solid fa-droplet service-title-icon"></i> <br /><span data-i18n="about-service-2-title">Elegant
+          Spa Room</span>
+        </h4>
+        <p class="service-description" data-i18n="about-service-2-desc">
+          Step into our luxurious spa environment designed for ultimate comfort and tranquility. Our elegantly appointed rooms feature soft lighting, soothing music, and premium amenities to create the perfect atmosphere for your wellness journey and complete relaxation.
+        </p>
+      </div>
+      
+    </div>
+
+    <!-- Service 3 -->
+    <div class="row service-card align-items-center mb-5">
+      <div class="col-md-6 service-img-wrapper serviceImage left">
+        <img src="/Photos/about3.webp" alt="Skin Relax Treatment" />
+      </div>
+      <div class="col-md-6 service-content">
+        <div class="service-icon"></div>
+        <h4 class="service-title">
+          <i class="fa-solid fa-person service-title-icon"></i> <br />
+          <span data-i18n="about-service-3-title">Skin Relax Treatment</span>
+        </h4>
+        <p class="service-description" data-i18n="about-service-3-desc">
+          Rejuvenate your skin with our comprehensive relaxation treatment. Using premium natural products and expert techniques, we help reduce stress-related skin issues, improve complexion, and restore your skin's natural radiance and youthful glow.
+        </p>
+      </div>
+    </div>
+  </section>
+  <!-- testimonial section part start-->
+  <section class="testimonial-section">
+    <h1 class="text-center my-lg-5 testimonial-title my-1 fw-bold ">
+        Why Customers Trust Us – In Their Own Words
+    </h1>
+        <div class="title-underline"></div>
+
+    <div class="container ">
+
+      <div id="testimonialSlider" class="carousel slide " data-bs-ride="carousel">
+
+        <!-- Pink Dots (3 dots) -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#testimonialSlider" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#testimonialSlider" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#testimonialSlider" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner ">
+
+          <!-- Slide 1 (2 items) -->
+          <div class="carousel-item active">
+            <div class="row justify-content-center">
+
+              <div class="col-md-6">
+                <div class="testimonial-box">
+                  <div class="testimonial-photo">
+                    <img src="/Photos//test3.avif">
+                  </div>
+                  <div class="testimonial-text">
+                    <p>The spa services here are absolutely amazing. I felt completely rejuvenated after my stone massage treatment. Highly recommend to anyone seeking relaxation!</p>
+                    <div class="rating">★ ★ ★ ★ ☆</div>
+                    <div class="name">Jessica Thomas</div>
+                    <div class="role">Musician</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="testimonial-box">
+                  <div class="testimonial-photo">
+                    <img src="/Photos//test2.avif">
+                  </div>
+                  <div class="testimonial-text">
+                    <p>Outstanding customer service and professional therapists. The elegant spa room created the perfect atmosphere for complete relaxation. Worth every penny!</p>
+                    <div class="rating">★ ★ ★ ★ ☆</div>
+                    <div class="name">Bruce Lane</div>
+                    <div class="role">CEO</div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+
+              <div class="col-md-6">
+                <div class="testimonial-box">
+                  <div class="testimonial-photo">
+                    <img src="/Photos//test1.avif">
+                  </div>
+                  <div class="testimonial-text">
+                    <p>Best spa experience I've had! The skin relaxation treatment left my skin glowing and feeling incredibly smooth. The team is very attentive and caring.</p>
+                    <div class="rating">★ ★ ★ ★ ★</div>
+                    <div class="name">Emily Carter</div>
+                    <div class="role">Designer</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="testimonial-box">
+                  <div class="testimonial-photo">
+                    <img src="/Photos//test3.avif">
+                  </div>
+                  <div class="testimonial-text">
+                    <p>I visited for the massage treatment and left feeling completely refreshed. The therapists are highly skilled and the whole experience was perfect. Will definitely return!</p>
+                    <div class="rating">★ ★ ★ ★ ☆</div>
+                    <div class="name">Mark Wilson</div>
+                    <div class="role">Manager</div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+
+              <div class="col-md-6">
+                <div class="testimonial-box">
+                  <div class="testimonial-photo">
+                    <img src="/Photos//test2.avif">
+                  </div>
+                  <div class="testimonial-text">
+                    <p>A wonderful sanctuary for wellness! The therapists are knowledgeable and truly care about your well-being. My stress melted away during my visit.</p>
+                    <div class="rating">★ ★ ★ ★ ☆</div>
+                    <div class="name">Sarah Lee</div>
+                    <div class="role">Artist</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="testimonial-box">
+                  <div class="testimonial-photo">
+                    <img src="/Photos//test1.avif">
+                  </div>
+                  <div class="testimonial-text">
+                    <p>Exceptional service from start to finish! Every detail was thoughtfully planned. I've recommended Beauty Group to all my friends and family. Five stars!</p>
+                    <div class="rating">★ ★ ★ ★ ★</div>
+                    <div class="name">David Parker</div>
+                    <div class="role">Founder</div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <!-- testimonial section part end-->
+  <!------ Our Team section part end----->
+  <section class="py-5">
+    <div class="container text-center">
+      <h2 class="testimonial-title">Our Team</h2>
+      <div class="title-underline"></div>
+
+      <div class="row justify-content-center">
+
+        <!-- Team Item -->
+        <div class="col-md-3 mb-4">
+          <div class="team-card">
+            <img src="/Photos//our1.webp" class="img-fluid team-img" />
+            <div class="overlay"></div>
+
+            <div class="social-icons">
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+              <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <h5 class="mt-3 our-text">Caroline</h5>
+          <p class="text-muted our-text">Spa Therapist</p>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="team-card">
+            <img src="/Photos//our2.webp" class="img-fluid team-img" />
+            <div class="overlay"></div>
+
+            <div class="social-icons">
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+              <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <h5 class="mt-3 our-text">Kimberly</h5>
+          <p class="text-muted our-text">Supporter</p>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="team-card">
+            <img src="/Photos//our3.webp" class="img-fluid team-img" />
+            <div class="overlay"></div>
+
+            <div class="social-icons">
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+              <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <h5 class="mt-3 our-text">Leonard</h5>
+          <p class="text-muted our-text">Designer</p>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="team-card">
+            <img src="/Photos//our4.webp" class="img-fluid team-img" />
+            <div class="overlay"></div>
+
+            <div class="social-icons">
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+              <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <h5 class="mt-3 our-text">Nicholas</h5>
+          <p class="text-muted our-text">Developer</p>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+  <!----- Our Team section part end----->
+  <button id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../JS/script.js"></script>
+</body>
+
+</html>
