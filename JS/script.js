@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', function() {
         form.addEventListener('submit', function(e) {
             e.preventDefault();
             const nameInput = document.getElementById('bioXinName');
-            const phoneNumber = '+8801970713237';
+            const phoneNumber = '+8801949170236';
             
             if (nameInput.value.trim()) {
                 // Create WhatsApp message with the user's name
